@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Рассвет — Завод пластиковых окон в Тамбове</title>
+  <meta name="description" content="Пластиковые и алюминиевые окна, остекление балконов и входные двери напрямую от завода «Рассвет» в Тамбове. Бесплатный замер, монтаж по ГОСТу, гарантия 5 лет." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/img/vt_logo_style1.png" alt="Завод окон Рассвет" class="brand-logo" />
+        <span class="brand-tag">Завод окон<br />Тамбов и область</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="okna.html">Пластиковые окна</a>
+        <a href="#catalog">Продукция</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#works">Наши работы</a>
+        <a href="#offices">Офисы</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-phone">
+          <a href="tel:+74752263333">+7 (4752) 26-33-33</a>
+          <span>6 офисов в Тамбове</span>
+        </div>
+        <button class="btn btn-primary" data-open-modal="Бесплатный замер">Бесплатный замер</button>
+        <button class="burger-btn" id="burgerBtn" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Собственное производство в Тамбове</span>
+          <h1>Тёплые пластиковые окна <span>напрямую с завода</span></h1>
+          <p class="hero-lead">
+            Изготовим и установим окна, балконные блоки и двери под ваши размеры.
+            Профиль BrusBox, фурнитура Maco и подоконники Danke — без наценок посредников и с гарантией 5 лет.
+          </p>
+          <div class="hero-cta">
+            <a href="#calculator" class="btn btn-primary btn-lg">Рассчитать стоимость</a>
+            <a href="okna.html" class="btn btn-outline btn-lg">Смотреть профили окон</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">5 лет</div>
+              <div class="metric-lbl">Гарантия на изделия и монтаж</div>
+            </div>
+            <div>
+              <div class="metric-val">0 ₽</div>
+              <div class="metric-lbl">Выезд замерщика по Тамбову</div>
+            </div>
+            <div>
+              <div class="metric-val">0%</div>
+              <div class="metric-lbl">Рассрочка и кредит без переплат</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo-wrap">
+            <img src="assets/img/NQEJka9qQWw.jpg" alt="Ламинированные пластиковые окна завода Рассвет" />
+            <div class="hero-float-card">
+              <div>
+                <strong>Быстрый расчёт за 5 минут</strong>
+                <span>Выезд мастера в удобное для вас время</span>
+              </div>
+              <button class="btn btn-soft" data-open-modal="Быстрый расчёт и замер">Вызвать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Почему «Рассвет»</span>
+            <h2 class="section-title">Честная заводская цена и полный цикл работ</h2>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+            </div>
+            <h3>Прямые цены завода</h3>
+            <p>Собственный цех в Тамбове и прямые поставки профиля BrusBox — вы не переплачиваете дилерам.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <h3>Монтаж по ГОСТу</h3>
+            <p>Штатные монтажные бригады с опытом. Аккуратный демонтаж, герметизация и вынос строительного мусора.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Гарантия 5 лет</h3>
+            <p>Официальный договор, гарантийное и постгарантийное обслуживание каждого установленного окна.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Тамбов и область</h3>
+            <p>6 офисов продаж в городе и выезд замерщиков во все населённые пункты Тамбовской области.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Tabs -->
+    <section class="section section-soft" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Продукция</span>
+            <h2 class="section-title">Окна, балконы, двери и комплектующие</h2>
+            <p class="section-subtitle">Выберите категорию, чтобы посмотреть доступные решения и ориентировочную стоимость.</p>
+          </div>
+          <a href="okna.html" class="btn btn-outline">Все характеристики окон →</a>
+        </div>
+
+        <div class="tabs-bar" role="tablist">
+          <button class="tab-btn active" data-tab="windows">Окна</button>
+          <button class="tab-btn" data-tab="balconies">Балконы и лоджии</button>
+          <button class="tab-btn" data-tab="doors">Двери и перегородки</button>
+          <button class="tab-btn" data-tab="parts">Комплектующие (BrusBox, Maco, Danke)</button>
+        </div>
+
+        <!-- Tab: Windows -->
+        <div class="tab-panel active" data-panel="windows">
+          <div class="cards-grid-3">
+            <article class="product-card">
+              <div class="product-img">
+                <img src="assets/img/okna.jpg" alt="Классические пластиковые окна" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Хит продаж</span>
+                <h3>Пластиковые окна</h3>
+                <p>Тёплые энергосберегающие окна для квартир и частных домов. Надёжная шумоизоляция и простой уход.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>от</span> 9 800 ₽</div>
+                  <a href="okna.html" class="btn btn-soft">Подробнее</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img">
+                <img src="assets/img/NQEJka9qQWw.jpg" alt="Ламинированные окна" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Дизайн фасада</span>
+                <h3>Ламинированные окна</h3>
+                <p>Плёнки под дерево, антрацит и графит. Идеально подходят для коттеджей и современных интерьеров.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>от</span> 12 400 ₽</div>
+                  <a href="okna.html#lamination" class="btn btn-soft">Выбрать цвет</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img">
+                <img src="assets/img/lV8a6F3Tb7g.jpg" alt="Алюминиевые и панорамные окна" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Большие проёмы</span>
+                <h3>Алюминиевые и арочные окна</h3>
+                <p>Лёгкие и прочные конструкции любой геометрии для веранд, витражей и нестандартных проёмов.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>от</span> 14 200 ₽</div>
+                  <button class="btn btn-soft" data-open-modal="Алюминиевые / арочные окна">Рассчитать</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab: Balconies -->
+        <div class="tab-panel" data-panel="balconies">
+          <div class="cards-grid-3">
+            <article class="product-card">
+              <div class="product-img">
+                <img src="assets/img/SQgypoQakAw.jpg" alt="Остекление балконов" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Холодное и тёплое</span>
+                <h3>Остекление балконов и лоджий</h3>
+                <p>Раздвижные алюминиевые системы или тёплый ПВХ-профиль для объединения лоджии с комнатой.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>от</span> 28 500 ₽</div>
+                  <button class="btn btn-soft" data-open-modal="Остекление балкона">Рассчитать</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img">
+                <img src="assets/img/F9_zUab2Zmg.jpg" alt="Балконный блок" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Квартиры</span>
+                <h3>Балконные блоки</h3>
+                <p>Окно + балконная дверь с полным или панорамным остеклением, откосами и широким подоконником.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>от</span> 22 900 ₽</div>
+                  <button class="btn btn-soft" data-open-modal="Балконный блок">Рассчитать</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img">
+                <img src="assets/img/cox_g5SSxjo.jpg" alt="Обшивка и веранды" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Под ключ</span>
+                <h3>Обшивка балкона и веранды</h3>
+                <p>Наружная обшивка профнастилом, утепление и остекление загородных террас и веранд.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>от</span> 19 000 ₽</div>
+                  <button class="btn btn-soft" data-open-modal="Обшивка и остекление веранды">Рассчитать</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab: Doors -->
+        <div class="tab-panel" data-panel="doors">
+          <div class="cards-grid-3">
+            <article class="product-card">
+              <div class="product-img">
+                <img src="assets/img/gIJ3BFOtbC8.jpg" alt="Входные пластиковые двери" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Для бизнеса и дома</span>
+                <h3>Входные группы и двери</h3>
+                <p>Усиленный дверной профиль, многозапорные замки и доводчики для высокой проходимости.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>от</span> 24 500 ₽</div>
+                  <button class="btn btn-soft" data-open-modal="Входные двери">Рассчитать</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img">
+                <img src="assets/img/UtD9i6bQxfk.jpg" alt="Офисные перегородки" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Офисы и ТЦ</span>
+                <h3>Офисные перегородки</h3>
+                <p>Стеклянные, ПВХ и алюминиевые перегородки для зонирования магазинов, кабинетов и складов.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>от</span> 4 900 ₽/м²</div>
+                  <button class="btn btn-soft" data-open-modal="Офисные перегородки">Рассчитать</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img">
+                <img src="assets/img/EzCDJQ7VAuU.jpg" alt="Противопожарные двери" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Сертификация</span>
+                <h3>Противопожарные конструкции</h3>
+                <p>Сертифицированные противопожарные двери и перегородки для коммерческих и социальных объектов.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>по запросу</span></div>
+                  <button class="btn btn-soft" data-open-modal="Противопожарные двери">Уточнить цену</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab: Parts -->
+        <div class="tab-panel" data-panel="parts">
+          <div class="cards-grid-3">
+            <article class="product-card">
+              <div class="product-img contain">
+                <img src="assets/img/brus_box.jpg" alt="Профиль BrusBox" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Профильная система</span>
+                <h3>Профиль BrusBox</h3>
+                <p>Российская профильная система 60 и 70 мм, адаптированная под перепады температур средней полосы.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>серии</span> 60 / 70 мм</div>
+                  <a href="okna.html" class="btn btn-soft">Сравнить серии</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img contain">
+                <img src="assets/img/Maco-logo.jpg" alt="Фурнитура Maco" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Австрия</span>
+                <h3>Фурнитура Maco</h3>
+                <p>Мягкий ход ручки, микропроветривание, защита от провисания створки и противовзломные цапфы.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>ресурс</span> 40 000+ циклов</div>
+                  <button class="btn btn-soft" data-open-modal="Консультация по фурнитуре Maco">Задать вопрос</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img contain">
+                <img src="assets/img/danke_logo.jpg" alt="Подоконники Danke" />
+              </div>
+              <div class="product-body">
+                <span class="product-tag">Премиум-отделка</span>
+                <h3>Подоконники «Данке»</h3>
+                <p>Глянцевое и матовое акриловое покрытие ELESGO: не боятся царапин, горячих кружек и солнечного света.</p>
+                <div class="product-foot">
+                  <div class="price-tag"><span>более</span> 10 декоров</div>
+                  <button class="btn btn-soft" data-open-modal="Подоконники Danke">Подобрать цвет</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Calculator -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Онлайн-конфигуратор</span>
+            <h2 class="section-title">Рассчитайте окно под ваши размеры</h2>
+            <p class="section-subtitle">Выберите тип конструкции, профиль и цвет ламинации — превью и цена обновятся мгновенно.</p>
+          </div>
+        </div>
+
+        <div class="calc-wrap">
+          <div>
+            <div class="calc-group">
+              <div class="calc-label">1. Тип конструкции</div>
+              <div class="pill-options" data-calc-group="type">
+                <button class="pill-btn" data-val="single" data-base="8900">Одностворчатое</button>
+                <button class="pill-btn active" data-val="double" data-base="13400">Двухстворчатое</button>
+                <button class="pill-btn" data-val="triple" data-base="17800">Трёхстворчатое</button>
+                <button class="pill-btn" data-val="balcony" data-base="22900">Балконный блок</button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="range-grid">
+                <div>
+                  <div class="calc-label">Ширина <span id="widthVal">1400 мм</span></div>
+                  <input type="range" id="widthRange" min="600" max="2400" step="50" value="1400" />
+                </div>
+                <div>
+                  <div class="calc-label">Высота <span id="heightVal">1400 мм</span></div>
+                  <input type="range" id="heightRange" min="600" max="2200" step="50" value="1400" />
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-label">2. Профильная система</div>
+              <div class="pill-options" data-calc-group="profile">
+                <button class="pill-btn active" data-val="BrusBox 60" data-mult="1">BrusBox Aero (60 мм)</button>
+                <button class="pill-btn" data-val="BrusBox 70" data-mult="1.16">BrusBox Super Aero (70 мм)</button>
+                <button class="pill-btn" data-val="Алюминий" data-mult="1.28">Алюминиевый профиль</button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-label">3. Цвет рамы (ламинация)</div>
+              <div class="color-swatches" data-calc-group="color">
+                <button class="swatch-btn active" data-color="#ffffff" data-name="Классический белый" data-extra="0">
+                  <span class="swatch-dot" style="background:#ffffff"></span> Белый
+                </button>
+                <button class="swatch-btn" data-color="#353b3c" data-name="Антрацит серый" data-extra="0.18">
+                  <span class="swatch-dot" style="background:#353b3c"></span> Антрацит
+                </button>
+                <button class="swatch-btn" data-color="#9e6b3b" data-name="Золотой дуб" data-extra="0.2">
+                  <span class="swatch-dot" style="background:#9e6b3b"></span> Золотой дуб
+                </button>
+                <button class="swatch-btn" data-color="#4e3524" data-name="Тёмный дуб" data-extra="0.22">
+                  <span class="swatch-dot" style="background:#4e3524"></span> Тёмный дуб
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-group" style="margin-bottom:0">
+              <div class="calc-label">4. Дополнительные опции</div>
+              <div class="checks-grid">
+                <label class="check-item"><input type="checkbox" id="optEnergy" data-price="1400" checked /> Энергостеклопакет</label>
+                <label class="check-item"><input type="checkbox" id="optDanke" data-price="2600" /> Подоконник Danke</label>
+                <label class="check-item"><input type="checkbox" id="optMosquito" data-price="1100" checked /> Москитная сетка</label>
+                <label class="check-item"><input type="checkbox" id="optMount" data-price="3200" checked /> Монтаж по ГОСТ + откосы</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-preview-panel">
+            <div class="window-stage">
+              <div id="windowSvgMount"></div>
+              <div class="window-dims" id="windowDimsText">1400 × 1400 мм • Двухстворчатое</div>
+            </div>
+
+            <div class="calc-result-row">
+              <span style="font-size:14px;color:var(--text-muted);font-weight:700;">Ориентировочная цена</span>
+              <div class="calc-total" id="calcTotal">19 100 ₽</div>
+            </div>
+            <div class="calc-installment" id="calcInstallment">или от 1 590 ₽/мес в рассрочку 0%</div>
+            <p class="calc-summary" id="calcSummary">
+              BrusBox Aero (60 мм), Классический белый, энергостеклопакет, москитная сетка, монтаж по ГОСТ.
+            </p>
+            <button class="btn btn-primary btn-lg" style="width:100%" id="calcOrderBtn">
+              Зафиксировать расчёт и вызвать замерщика
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section-soft" id="works">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Портфолио</span>
+            <h2 class="section-title">Выполненные работы в Тамбове и области</h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <img src="assets/img/cox_g5SSxjo.jpg" alt="Окна в кирпичном доме" />
+            <div class="gallery-cap">
+              <strong>Частный дом в Тамбове</strong>
+              <span>Трёхстворчатые окна с энергопакетом</span>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/img/NQEJka9qQWw.jpg" alt="Ламинированные окна в коттедже" />
+            <div class="gallery-cap">
+              <strong>Коттедж с ламинацией</strong>
+              <span>Тёмный профиль под фасад</span>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/img/SQgypoQakAw.jpg" alt="Остекление лоджии" />
+            <div class="gallery-cap">
+              <strong>Остекление лоджии</strong>
+              <span>Раздвижная система + отделка</span>
+            </div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/img/gIJ3BFOtbC8.jpg" alt="Входная группа" />
+            <div class="gallery-cap">
+              <strong>Входная группа</strong>
+              <span>Усиленные двери с витражом</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offices -->
+    <section class="section" id="offices">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Контакты</span>
+            <h2 class="section-title">6 офисов продаж в Тамбове</h2>
+            <p class="section-subtitle">Приходите посмотреть образцы профиля BrusBox и декоры подоконников Danke или закажите бесплатный выезд замерщика на дом.</p>
+          </div>
+        </div>
+
+        <div class="offices-grid">
+          <div class="office-card">
+            <span class="office-city">Центр</span>
+            <div class="office-addr">ул. Советская, 60</div>
+            <a href="tel:+74752263333" class="office-phone">+7 (4752) 26-33-33</a>
+          </div>
+          <div class="office-card">
+            <span class="office-city">Юг</span>
+            <div class="office-addr">ул. Астраханская, 189А</div>
+            <a href="tel:+74752640000" class="office-phone">+7 (4752) 64-00-00</a>
+          </div>
+          <div class="office-card">
+            <span class="office-city">Центр / Север</span>
+            <div class="office-addr">ул. Чичканова / Советская, 89/164</div>
+            <a href="tel:+74752641133" class="office-phone">+7 (4752) 64-11-33</a>
+          </div>
+          <div class="office-card">
+            <span class="office-city">Запад</span>
+            <div class="office-addr">ул. Бастионная, 25</div>
+            <a href="tel:+74752441281" class="office-phone">+7 (4752) 44-12-81</a>
+          </div>
+          <div class="office-card">
+            <span class="office-city">Север</span>
+            <div class="office-addr">Бульвар Энтузиастов, 1</div>
+            <a href="tel:+74752641144" class="office-phone">+7 (4752) 64-11-44</a>
+          </div>
+          <div class="office-card">
+            <span class="office-city">ТЦ Улейстрой</span>
+            <div class="office-addr">Бульвар Энтузиастов, 1Г/2</div>
+            <a href="tel:+79004959700" class="office-phone">+7 (900) 495-97-00</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Бесплатный замер в удобное время</h2>
+            <p>
+              Мастер привезёт образцы профиля и ламинации, сделает точный замер проёмов и сразу назовёт финальную стоимость с учётом акций завода.
+            </p>
+          </div>
+          <form class="cta-form" data-demo-form>
+            <input type="text" name="name" placeholder="Ваше имя" required />
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+            <button type="submit" class="btn btn-white">Записаться на замер</button>
+            <span class="cta-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</span>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/img/vt_logo_style1.png" alt="Рассвет" style="height:38px; filter:brightness(0) invert(1); margin-bottom:14px;" />
+          <p style="font-size:14px; color:#9eb0a6; max-width:340px; margin:0;">
+            Завод пластиковых окон «Рассвет» — производство, продажа и установка окон, дверей и балконов в Тамбове и Тамбовской области.
+          </p>
+        </div>
+        <div>
+          <div class="footer-title">Разделы</div>
+          <div class="footer-links">
+            <a href="index.html">Главная</a>
+            <a href="okna.html">Пластиковые окна</a>
+            <a href="#catalog">Продукция</a>
+            <a href="#calculator">Калькулятор стоимости</a>
+            <a href="#offices">Офисы в Тамбове</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-title">Связаться с нами</div>
+          <div class="footer-links">
+            <a href="tel:+74752263333">+7 (4752) 26-33-33</a>
+            <a href="tel:+74752640000">+7 (4752) 64-00-00</a>
+            <a href="https://t.me/+79107516891" target="_blank" rel="noopener">Написать в Telegram</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Завод пластиковых окон «Рассвет», Тамбов</span>
+        <span>Демо-концепт редизайна rassvet68.ru</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="orderModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal" aria-label="Закрыть">×</button>
+      <h3 id="modalTitle">Бесплатный выезд замерщика</h3>
+      <p id="modalSubtitle">Оставьте телефон — перезвоним в течение 10 минут и подберём удобное время.</p>
+      <form class="modal-form" data-demo-form>
+        <input type="text" name="name" placeholder="Ваше имя" required />
+        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+        <textarea name="comment" id="modalComment" rows="3" placeholder="Комментарий или размеры (необязательно)"></textarea>
+        <button type="submit" class="btn btn-primary btn-lg">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Заявка отправлена (демо-режим)</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
